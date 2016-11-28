@@ -1,0 +1,31 @@
+Chords are denoted in a fairly standard format, but are shortened so that a single character represents a longer 'feature' of the name:
+
+* `maj` is denoted as `M`
+* `sus` is denoted as `s`
+* `add` is denoted as `^`
+* Everything else is standard.
+
+## E Chords (I/O and Stack Manipulation)
+
+| Chord         | Function      |
+| ------------- |:------------- |
+| `E` | Takes user input and evaluates. |
+| `Em` | Takes user input as a string. |
+| `E5` | Reads all data from STDIN and splits by newlines. |
+| `E6` | Reads all data from STDIN and splits by spaces. |
+| `E7` | Pop 1, Reads all data from STDIN and splits by the delimiter that was popped. |
+| `E9` | Reads all data from STDIN and splits by commas. |
+| `Es` | Pop 2, and push in reverse order (swap). |
+| `Em6` | Pop 1 and discard it. |
+| `Em7` | Pop 1 and push twice (duplicate). |
+| `EM7` | Pop 1 and push thrice (triplicate). |
+| `E11` | Rotate the entire stack by one place right. |
+| `Es4` | Rotate the entire stack by one place left. |
+| `E7#9` | Reverse the entire stack. |
+| `E75b` | Shuffle the entire stack. |
+| `E7b9` | Pop 3, and push in reverse order (swap first and third). |
+| `Eb^9` | Pop the item beneath the top stack item. |
+| `Em^9` | Pop the two item beneath the top stack item. |
+| `Ems4` | Sort the entire stack. |
+| `Em/B` | Sort the stack in descending order. |
+| `Em/D` | Pop 4, and push like 1, 3, 2, 4 (swap first and fourth). |

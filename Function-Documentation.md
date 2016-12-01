@@ -3,7 +3,17 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 * `maj` is denoted as `M`
 * `sus` is denoted as `s`
 * `add` is denoted as `^`
+* `dim` is denoted as `d`
 * Everything else is standard.
+
+## A Chords (Math Operations)
+
+| Chord         | Function      |
+| ------------- |:------------- |
+| `A` | Pops two values a, b off the stack and pushes `b + a`. |
+| `As` | Pops two values a, b off the stack and pushes `b - a`. |
+| `Am` | Pops two values a, b off the stack and pushes `b * a`. |
+| `Ad` | Pops two values a, b off the stack and pushes `b / a`. |
 
 ## E Chords (I/O and Stack Manipulation)
 

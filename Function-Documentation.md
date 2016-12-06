@@ -10,10 +10,17 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 
 | Chord         | Function      |
 | ------------- |:------------- |
-| `A` | Pops two values a, b off the stack and pushes `b + a`. |
-| `As` | Pops two values a, b off the stack and pushes `b - a`. |
-| `Am` | Pops two values a, b off the stack and pushes `b * a`. |
-| `Ad` | Pops two values a, b off the stack and pushes `b / a`. |
+| `A` | Pops two values `a, b` off the stack and pushes `b + a`. |
+| `As` | Pops two values `a, b` off the stack and pushes `b - a`. |
+| `Am` | Pops two values `a, b` off the stack and pushes `b * a`. |
+| `Ad` | Pops two values `a, b` off the stack and pushes `b / a`. |
+| `Ab` | Pops two values `a, b` off the stack and pushes `b % a`. |
+| `A+` | Pops one value `a` off the stack and pushes `a ** 2`. |
+| `A#` | Pops one value `a` off the stack and pushes `a ** 3`. |
+| `A4` | Pops one value `a` off the stack and pushes `a ** 1/2`. |
+| `A6` | Pops one value `a` off the stack and pushes `a ** 1/3`. |
+| `A7` | Pops two values `a, b` off the stack and pushes `b ** a`. |
+| `A9` | Pops two values `a, b` off the stack and pushes `b *** a`. |
 
 ## E Chords (I/O and Stack Manipulation)
 

@@ -20,7 +20,7 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `A4` | Pops one value `a` off the stack and pushes `a ** 1/2`. |
 | `A6` | Pops one value `a` off the stack and pushes `a ** 1/3`. |
 | `A7` | Pops two values `a, b` off the stack and pushes `b ** a`. |
-| `A9` | Pops two values `a, b` off the stack and pushes `b *** a`. |
+| `A9` | Pops two values `a, b` off the stack and pushes `b *** a`. (tetration) |
 
 ## E Chords (I/O and Stack Manipulation)
 

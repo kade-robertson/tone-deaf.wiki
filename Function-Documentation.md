@@ -25,6 +25,7 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `A#7` | Pops two values `a, b` off the stack and pushes `b >= a`. |
 | `A#d` | Pops one value `a` off the stack and pushes `parity(a)`. 0 is even, 1 is odd. |
 | `A#m` | Pops one value `a` off the stack and pushes `is_prime(a)`. |
+| `A/D` | Pops one value `a` off the stack and pushes `prime_factors(a)`. |
 
 ## E Chords (I/O and Stack Manipulation)
 

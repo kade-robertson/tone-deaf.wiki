@@ -32,6 +32,9 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `Ab4` | Pops one value `a` off the stack and pushes `floor(a)`. |
 | `Ab7` | Pops one value `a` off the stack and pushes `ceil(a)`. |
 | `Abd` | Pops two values `a, b` off the stack and pushes `b // a`. |
+| `Abm` | Pops two values `a, b` off the stack and pushes `[b // a, b % a]`. (divmod) |
+| `Am6` | Pops two values `a, b` off the stack and pushes `gcd(b, a)`. |
+| `Am7` | Pops two values `a, b` off the stack and pushes `lcm(b, a)`. |
 
 ## E Chords (I/O and Stack Manipulation)
 

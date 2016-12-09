@@ -28,6 +28,10 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `A/D` | Pops one value `a` off the stack and pushes `prime_factors(a)`. |
 | `A7+` | Pops one value `a` off the stack and pushes `a * 2`. |
 | `AM7` | Pops one value `a` off the stack and pushes `a / 2`. |
+| `Ab+` | Pops one value `a` off the stack and pushes `round(a)`. |
+| `Ab4` | Pops one value `a` off the stack and pushes `floor(a)`. |
+| `Ab7` | Pops one value `a` off the stack and pushes `ceil(a)`. |
+| `Abd` | Pops two values `a, b` off the stack and pushes `b // a`. |
 
 ## E Chords (I/O and Stack Manipulation)
 

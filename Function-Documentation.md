@@ -26,6 +26,8 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `A#d` | Pops one value `a` off the stack and pushes `parity(a)`. 0 is even, 1 is odd. |
 | `A#m` | Pops one value `a` off the stack and pushes `is_prime(a)`. |
 | `A/D` | Pops one value `a` off the stack and pushes `prime_factors(a)`. |
+| `A11` | Pops three values `a, b, c` off the stack and pushes `pow(c, b, a)`. (power w/ modulus) |
+| `A13` | Pops three values `a, b, c` off the stack and pushes `tetr(c, b, a)`. (tetration w/ modulus) |
 | `A7+` | Pops one value `a` off the stack and pushes `a * 2`. |
 | `AM7` | Pops one value `a` off the stack and pushes `a / 2`. |
 | `Ab+` | Pops one value `a` off the stack and pushes `round(a)`. |

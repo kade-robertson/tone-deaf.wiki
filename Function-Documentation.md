@@ -37,6 +37,9 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `Abm` | Pops two values `a, b` off the stack and pushes `[b // a, b % a]`. (divmod) |
 | `Am6` | Pops two values `a, b` off the stack and pushes `gcd(b, a)`. |
 | `Am7` | Pops two values `a, b` off the stack and pushes `lcm(b, a)`. |
+| `Am9` | Pops one value `a` off the stack and pushes the `a`th triangular number. |
+| `A#M7` | Pops two values `a, b` off the stack and pushes `P(b, a)`. |
+| `A#m7` | Pops two values `a, b` off the stack and pushes `C(b, a)`. |
 
 ## E Chords (I/O and Stack Manipulation)
 

@@ -41,6 +41,15 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `A#M7` | Pops two values `a, b` off the stack and pushes `P(b, a)`. |
 | `A#m7` | Pops two values `a, b` off the stack and pushes `C(b, a)`. |
 
+## D Chords (String and List Manipulation)
+| Chord         | Function      |
+| ------------- |:------------- |
+| `D` | Pops a list/string `s` and pushes the reverse (`s[::-1]`). |
+| `D#` | Pops a list/string `s` and pushes a shuffled version (`shuffle(s)`). |
+| `D#4` | Pops two integers `a, b` and one string/list `s` and pushes a sliced string (`s[b:a]`).<sup>1</sup> |
+| `D#7` | Pops three integers `a, b, c` and one string/list `s` and pushes a sliced string (`s[c:b:a]`)<sup>1</sup> |
+| `D#m` | Pops a list/string `s` and pushes with every other item removed (`s[::2]`). |
+
 ## E Chords (I/O and Stack Manipulation)
 
 | Chord         | Function      |
@@ -65,3 +74,5 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `Ems4` | Sort the entire stack. |
 | `Em/B` | Sort the stack in descending order. |
 | `Em/D` | Pop 4, and push like 1, 3, 2, 4 (swap first and fourth). |
+
+<sup>1 - If the ending index is 0 then it is replaced with the length of the string. If the starting index is 0 no modifications are made. If the skip value is 0 it will be reset to 1.</sup>

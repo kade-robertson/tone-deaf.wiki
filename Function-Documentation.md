@@ -48,7 +48,11 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `D#` | Pops a list/string `s` and pushes a shuffled version (`shuffle(s)`). |
 | `D#4` | Pops two integers `a, b` and one string/list `s` and pushes a sliced string (`s[b:a]`).<sup>1</sup> |
 | `D#7` | Pops three integers `a, b, c` and one string/list `s` and pushes a sliced string (`s[c:b:a]`)<sup>1</sup> |
-| `D#m` | Pops a list/string `s` and pushes with every other item removed (`s[::2]`). |
+| `D#m` | Pops a list/string `s` and pushes with every other element (`s[::2]`).<sup>2</sup> |
+| `D#m7` | Pops a list/string `s` and pushes with every third element (`s[::3]`).<sup>2</sup> |
+| `D#M7` | Pops a list/string `s` and pushes with every fifth element (`s[::5]`).<sup>2</sup> |
+| `Dm7` | Pops a list/string `s` and appends values to create a palindrome (`s + s[::-1][1:]`). |
+| `Dm9` | Pops a list/string `s` and checks if it is a palindrome or not. |
 
 ## E Chords (I/O and Stack Manipulation)
 
@@ -76,3 +80,4 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `Em/D` | Pop 4, and push like 1, 3, 2, 4 (swap first and fourth). |
 
 <sup>1 - If the ending index is 0 then it is replaced with the length of the string. If the starting index is 0 no modifications are made. If the skip value is 0 it will be reset to 1.</sup>
+<sup>2 - All of these will optionally allow an integer to be provided first. If the first thing popped is an integer, it will pop a list/string after and perform the described action, but the popped integer acts as the starting index.</sup>

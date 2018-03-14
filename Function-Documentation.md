@@ -79,6 +79,8 @@ Chords are denoted in a fairly standard format, but are shortened so that a sing
 | `Em/B` | Sort the stack in descending order. |
 | `Em/D` | Pop 4, and push like 1, 3, 2, 4 (swap first and fourth). |
 
+### Footnotes
+
 <sup>1 - If the ending index is 0 then it is replaced with the length of the string. If the starting index is 0 no modifications are made. If the skip value is 0 it will be reset to 1.</sup>
 
 <sup>2 - All of these will optionally allow an integer to be provided first. If the first thing popped is an integer, it will pop a list/string after and perform the described action, but the popped integer acts as the starting index.</sup>
